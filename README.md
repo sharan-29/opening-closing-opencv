@@ -1,6 +1,6 @@
 # OPENING--AND-CLOSING
-### Name - MIDHUN S
-### Register Number - 212224230158
+### Name - Sharan Kumar G
+### Register Number - 212224230260
 ## Aim
 To implement Opening and Closing using Python and OpenCV.
 
@@ -67,13 +67,16 @@ plt.axis('off')
 ## Output:
 
 ### Display the input Image
-<img width="465" height="502" alt="image" src="https://github.com/user-attachments/assets/8a4514a7-be57-4988-b418-1625c122bf65" />
+<img width="492" height="516" alt="image" src="https://github.com/user-attachments/assets/24a8598a-517c-4442-b66a-a8b9f7f42d54" />
+
 
 ### Display the result of Opening
-<img width="467" height="507" alt="image" src="https://github.com/user-attachments/assets/07095e2c-aa99-42ba-8a7a-b79e1f230af4" />
+<img width="488" height="513" alt="image" src="https://github.com/user-attachments/assets/faee47a8-b6b5-45f1-b5cd-df7029e9031e" />
+
 
 ### Display the result of Closing
-<img width="470" height="490" alt="image" src="https://github.com/user-attachments/assets/7e391c88-2572-48c2-bd04-b90ea3113b62" />
+<img width="502" height="520" alt="image" src="https://github.com/user-attachments/assets/0b8c2e70-db22-44b0-b3fb-bfc6f2325fec" />
+
 
 
 
